@@ -1,10 +1,31 @@
 *{
     text-align: center;
 }
+body{
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.carte{
+    border: 1px solid white;
+    border-radius: 2vmin;
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 10px gray;
+
+}
 img {
     width: 100px;
-    border-radius: 10vmin;
+    height: 100px;
+    border-radius: 50%;
     border: 0.25vmin solid black;
+}
+div{
+    margin-top: 15px;
 }
 div h1{
     font-size: 20px;
@@ -12,4 +33,24 @@ div h1{
 P{
     color: gray;
     font-size: 12px;
+}
+.fol {
+    padding: 10px 25px;
+    border: 1px solid blue;
+    border-radius: 2vmin;
+    color: white;
+    background-color: blue;
+    cursor: pointer;
+}
+.fol:hover{
+    background-color: white;
+    color: blue;
+}
+.mes{
+    padding: 10px 25px;
+    border: 1px solid blue;
+    border-radius: 2vmin;
+    color: blue;
+    background-color: white;
+    cursor: pointer;
 }
