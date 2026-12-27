@@ -1,0 +1,15 @@
+*{
+    text-align: center;
+}
+img {
+    width: 100px;
+    border-radius: 10vmin;
+    border: 0.25vmin solid black;
+}
+div h1{
+    font-size: 20px;
+}
+P{
+    color: gray;
+    font-size: 12px;
+}
